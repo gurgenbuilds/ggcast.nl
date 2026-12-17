@@ -51,6 +51,7 @@ p { margin: 0 0 1em; }
 .site-header nav ul { list-style: none; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 26px; margin: 0; padding: 0; }
 .site-header nav a:not(.btn) { color: #b7c1d1; text-decoration: none; font-weight: 550; font-size: .96rem; transition: color .2s; }
 .site-header nav a:not(.btn):hover { color: #fff; }
+.is-disabled { color: #4f5a6b; font-weight: 550; font-size: .96rem; cursor: not-allowed; }
 
 /* Hero */
 .hero { position: relative; overflow: hidden; background: var(--night); color: #fff; padding: 96px 0 112px; }
