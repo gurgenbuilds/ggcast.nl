@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan een kennismaking | GGCast</title>
+<meta name="description" content="Vertel ons over uw organisatie en uw schermen. U ontvangt een voorstel op maat.">
+<meta name="theme-color" content="#070b14">
+<link rel="canonical" href="https://ggcast.nl/kennismaking.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-form">
+
+<a class="skip" href="#inhoud">Naar de inhoud</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="index.html" aria-label="GGCast, naar de homepage">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="16" width="34" height="24" rx="3" fill="none" stroke="currentColor" stroke-width="4"/><path d="M17 47h16" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M48 21a13 13 0 0 1 0 15M54 15a21 21 0 0 1 0 27" fill="none" stroke="var(--warm)" stroke-width="4" stroke-linecap="round"/></svg>
+      <span>GGCast</span>
+    </a>
+    <nav aria-label="Hoofdmenu">
+      <ul>
+        <li><a href="index.html#diensten">Diensten</a></li>
+        <li><a href="index.html#werkwijze">Werkwijze</a></li>
+        <li><a href="index.html#pakketten">Pakketten</a></li>
+        <li><a href="index.html#vragen">Vragen</a></li>
+        <li><a href="index.html">&larr; Terug naar home</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="inhoud">
+  <section class="form-hero">
+    <div class="wrap form-grid">
+      <div class="form-intro">
+        <p class="kicker">Kennismaking</p>
+        <h1>Vertel ons over uw schermen.</h1>
+        <p class="lead-dark">Een paar vragen, dan weten we genoeg voor een eerste gesprek. Wij nemen daarna contact met u op om een kennismaking in te plannen.</p>
+        <ul class="checks checks-compact">
+          <li><h3>Vrijblijvend</h3><p>Een gesprek verplicht u tot niets.</p></li>
+          <li><h3>Voorstel op maat</h3><p>Afgestemd op uw aantal schermen en locaties.</p></li>
+          <li><h3>Eén aanspreekpunt</h3><p>U spreekt direct met de persoon die het ook regelt.</p></li>
+        </ul>
+        <p class="small">Liever direct mailen? <a href="mailto:info@ggcast.nl">info@ggcast.nl</a></p>
+      </div>
+
+      <form class="form-card" action="https://api.web3forms.com/submit" method="POST">
+        <!-- Web3Forms: de access key is openbaar bedoeld; inzendingen gaan naar het e-mailadres van de key. -->
+        <input type="hidden" name="access_key" value="WEB3FORMS-ACCESS-KEY">
+        <input type="hidden" name="subject" value="Nieuwe kennismakingsaanvraag via ggcast.nl">
+        <input type="hidden" name="from_name" value="GGCast website">
+        <input type="hidden" name="redirect" value="https://ggcast.nl/bedankt.html">
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <fieldset>
+          <legend>Uw gegevens</legend>
+          <div class="field-row">
+            <label>Naam <span class="req" aria-hidden="true">*</span>
+              <input type="text" name="naam" autocomplete="name" required>
+            </label>
+            <label>Organisatie <span class="req" aria-hidden="true">*</span>
+              <input type="text" name="organisatie" autocomplete="organization" required>
+            </label>
+          </div>
+          <div class="field-row">
+            <label>E-mailadres <span class="req" aria-hidden="true">*</span>
+              <input type="email" name="email" autocomplete="email" required>
+            </label>
+            <label>Telefoonnummer <span class="opt">(optioneel)</span>
+              <input type="tel" name="telefoon" autocomplete="tel">
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Uw situatie</legend>
+          <div class="field-row">
+            <label>Omvang organisatie
+              <select name="omvang">
+                <option value="">Maak een keuze</option>
+                <option>1 tot 10 medewerkers</option>
+                <option>10 tot 50 medewerkers</option>
+                <option>50 tot 250 medewerkers</option>
+                <option>Meer dan 250 medewerkers</option>
+              </select>
+            </label>
+            <label>Aantal schermen
+              <select name="aantal_schermen">
+                <option value="">Maak een keuze</option>
+                <option>1</option>
+                <option>2 tot 4</option>
+                <option>5 tot 9</option>
+                <option>10 tot 19</option>
+                <option>20 of meer</option>
+                <option>Weet ik nog niet</option>
+              </select>
+            </label>
+          </div>
+          <div class="field-row">
+            <label>Aantal locaties
+              <select name="aantal_locaties">
+                <option value="">Maak een keuze</option>
+                <option>1</option>
+                <option>2 tot 5</option>
+                <option>Meer dan 5</option>
+              </select>
+            </label>
+            <label>Gewenste start
+              <select name="start">
+                <option value="">Maak een keuze</option>
+                <option>Zo snel mogelijk</option>
+                <option>Binnen 3 maanden</option>
+                <option>Later dit jaar</option>
+                <option>Ik oriënteer me nog</option>
+              </select>
+            </label>
+          </div>
+          <div class="field">
+            <span class="field-label">Waar komen de schermen?</span>
+            <div class="chips">
+              <label class="chip"><input type="checkbox" name="plekken[]" value="Receptie en entree"><span>Receptie en entree</span></label>
+              <label class="chip"><input type="checkbox" name="plekken[]" value="Kantine"><span>Kantine</span></label>
+              <label class="chip"><input type="checkbox" name="plekken[]" value="Wachtruimte"><span>Wachtruimte</span></label>
+              <label class="chip"><input type="checkbox" name="plekken[]" value="Winkel of etalage"><span>Winkel of etalage</span></label>
+              <label class="chip"><input type="checkbox" name="plekken[]" value="Werkvloer"><span>Werkvloer</span></label>
+              <label class="chip"><input type="checkbox" name="plekken[]" value="Anders"><span>Anders</span></label>
+            </div>
+          </div>
+          <div class="field">
+            <span class="field-label">Heeft u al schermen?</span>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="schermen_aanwezig" value="Ja"><span>Ja</span></label>
+              <label class="chip"><input type="radio" name="schermen_aanwezig" value="Nee"><span>Nee</span></label>
+              <label class="chip"><input type="radio" name="schermen_aanwezig" value="Deels"><span>Deels</span></label>
+            </div>
+          </div>
+          <label class="field">Wat wilt u laten zien? <span class="opt">(optioneel)</span>
+            <textarea name="bericht" rows="4" placeholder="Bijvoorbeeld: welkomstberichten bij de receptie en nieuws voor medewerkers in de kantine."></textarea>
+          </label>
+        </fieldset>
+
+        <label class="consent">
+          <input type="checkbox" name="akkoord_privacy" value="Ja" required>
+          <span>Ik ga akkoord dat GGCast mijn gegevens gebruikt om contact met mij op te nemen. Zie de <a href="#privacy">privacyverklaring</a>.</span>
+        </label>
+
+        <button class="btn btn-lg btn-block" type="submit">Verstuur aanvraag</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="section privacy" id="privacy">
+    <div class="wrap narrow-text">
+      <h2>Privacyverklaring contactformulier</h2>
+      <p>GGCast is een handelsnaam van Grigorjan Ventures (KvK 42250837). Wij gebruiken de gegevens die u via dit formulier invult alleen om uw aanvraag te beantwoorden en een eventueel voorstel te doen. We verkopen of delen uw gegevens niet voor marketingdoeleinden.</p>
+      <p>Het formulier wordt verwerkt door Web3Forms, dat de inzending per e-mail aan ons doorstuurt. Wij bewaren aanvragen die niet tot een samenwerking leiden maximaal 12 maanden.</p>
+      <p>U kunt altijd vragen welke gegevens wij van u hebben, of vragen om ze te wijzigen of te verwijderen. Mail daarvoor naar <a href="mailto:info@ggcast.nl">info@ggcast.nl</a>. Heeft u een klacht, dan kunt u die ook indienen bij de Autoriteit Persoonsgegevens.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-bottom footer-bottom-only">
+    <p>&copy; 2026 Grigorjan Ventures &middot; KvK 42250837</p>
+    <p>Deze website gebruikt geen cookies en geen trackers.</p>
+  </div>
+</footer>
+
+</body>
+</html>
